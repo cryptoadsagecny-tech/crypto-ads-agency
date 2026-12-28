@@ -1,6 +1,6 @@
 # Crypto Ads Agency
 
-<a href="https://cryptoadsagency.com/"><img src="https://cryptoadsagency.com/wp-content/uploads/2026/12/crypto-ads-agency-logo-green.webp" alt="Crypto Ads Agency" width="320"></a>
+<a href="https://cryptoadsagency.com/"><img src="https://cryptoadsagency.com/wp-content/uploads/2026/12/crypto-ads-agency-logo-orange.webp" alt="Crypto Ads Agency" width="320"></a>
 
 Welcome to the official GitHub repository for **[Crypto Ads Agency](https://cryptoadsagency.com/)**. We specialize in full-funnel Web3 marketing, high-converting paid acquisition, and custom growth strategies tailored for crypto, DeFi, NFT, and blockchain projects.
 
